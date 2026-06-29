@@ -1,0 +1,77 @@
+/* CSS Variables for Light/Dark Mode */
+:root {
+    --bg-main: #f0f9ff;
+    /* Och ko'k (sky-50) */
+    --bg-panel: #ffffff;
+    --text-main: #0f172a;
+    --border-color: #cbd5e1;
+    --primary: #0ea5e9;
+    --primary-hover: #0284c7;
+    --btn-bg: #f1f5f9;
+}
+
+[data-theme="dark"] {
+    --bg-main: #020617;
+    /* Juda to'q ko'k (slate-950) */
+    --bg-panel: #0f172a;
+    /* To'q ko'k panel (slate-900) */
+    --text-main: #f8fafc;
+    --border-color: #334155;
+    --primary: #38bdf8;
+    --primary-hover: #0ea5e9;
+    --btn-bg: #1e293b;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+.panel {
+    background-color: var(--bg-panel);
+    border-color: var(--border-color);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.theme-btn {
+    background-color: var(--btn-bg);
+    color: var(--text-main);
+    border-color: var(--border-color);
+}
+
+.theme-btn:hover {
+    filter: brightness(0.9);
+}
+
+/* Tab Active State */
+.tab-btn {
+    background-color: var(--btn-bg);
+    color: var(--text-main);
+}
+
+.tab-btn.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Custom Scrollbar for Excel Table */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-panel);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
